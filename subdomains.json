@@ -1,5 +1,4 @@
 {
-    "bliss": "bliss-mauve-eight.vercel.app",
     "5chan": "5chan-vercel.vercel.app",
     "a": "192.168.5.20",
     "ab": "192.168.5.20",
@@ -33,6 +32,7 @@
     "baz": "ns1.desec.io",
     "beam": "beam-gateway.pages.dev",
     "bestspark": "15.204.67.205",
+    "bliss": "bliss-mauve-eight.vercel.app",
     "botanybase": "botanybase.github.io",
     "btch": "hostinger-bot.github.io",
     "bubbles": "ns1.desec.io",
